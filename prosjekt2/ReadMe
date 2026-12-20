@@ -1,0 +1,35 @@
+—----------------------------------------------------READ.ME—---------------------------------------------------------
+
+How to run the code:
+
+Firstly ensure that the folder has all the necessary files. There should be a jupyter notebook (project_notebook) and two datasets (dataset.npz and corrupt_dataset.npz). After checking the presence of all the files, you can proceed to open the folder in a python enabled IDE of your choice, in our case, we chose to use VSCode. 
+
+The jupyter notebook, ‘project_notebook’, has the executable code needed to run the entire analysis on the data in order to reproduce our results. 
+However before you can run the code, please check that all the imported libraries are installed. 
+This can be done by seeing if VSCode gives a highlighted line under the different imports. 
+If you are missing some of the imports, the installation guides can be found on the homepage of each of the libraries.
+
+You can now run the entire algorithm by clicking the ‘Run All’ button on the menu bar above in the notebook. This will ensure that all cells are being executed.
+So please be mindful that the code can take up to 30 minutes of runtime when running on your PC. 
+Python libraries used in this project:
+NumPy (numpy):
+    import numpy as np
+
+Pandas (pd):
+    import pandas as pd
+
+scikit-learn:
+    from sklearn.model_selection import train_test_split
+    from sklearn.decomposition import PCA
+    from sklearn.metrics import accuracy_score, balanced_accuracy_score, f1_score, precision_score, recall_score
+    from sklearn.model_selection import GridSearchCV
+    from sklearn.svm import SVC
+    from sklearn.neighbors import KNeighborsClassifier
+    from sklearn.metrics import confusion_matrix
+    from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
+    from sklearn.decomposition import PCA
+
+Matplotlib (matplotlib.pyplot):
+    import matplotlib.pyplot as plt
+
+—---------------------------------------------------------------------------------------------------------------------------—
